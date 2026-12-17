@@ -1,0 +1,24 @@
+# Données brutes : ne jamais publier le CSV (données potentiellement personnelles)
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Secrets et fichiers locaux
+.env
+*.log
+.DS_Store
+Thumbs.db
+
+# Dossiers d'outils personnels
+.vscode/
+.claude/
+.agents/
+
+# À GARDER dans le dépôt (ne pas ignorer) :
+#   app.py, modele.py, modele_resiliation.joblib, requirements.txt, tpr.ipynb, README.md
